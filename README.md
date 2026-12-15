@@ -1,4 +1,4 @@
-# PDFKit
+# OmniPDF
 
 在浏览器界面里处理 PDF，文件留在本机。
 
@@ -64,7 +64,7 @@
 ## 目录结构（规划）
 
 ```
-pdf-kit/
+omni-pdf/
 ├── apps/
 │   ├── web/              # Vue 3 + TypeScript 界面
 │   └── server/           # Node.js 服务与任务队列
