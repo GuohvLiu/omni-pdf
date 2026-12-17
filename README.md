@@ -1,4 +1,8 @@
-# OmniPDF
+# Omni PDF
+
+[![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-a5b4fc?style=flat-square)](LICENSE)[![Vue](https://img.shields.io/badge/Vue-3-42b883?style=flat-square&logo=vuedotjs&logoColor=white)](https://vuejs.org)[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)[![Node](https://img.shields.io/badge/Node.js-22-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+
+站点 [omni.guohv.com](https://omni.guohv.com/)，眼下是一页占位，等第一个能用的版本再换。
 
 在浏览器界面里处理 PDF，文件留在本机。
 
@@ -82,6 +86,18 @@ omni-pdf/
 - 不承诺段落重排到换行重算：改字保证不错位，版式大改交给专门的排版软件
 - 不做图像创作，不做 Office 排版替代品
 - 不做账号体系与云同步
+
+## 站点占位
+
+`web/index.html` 是单独一页，跟将来的应用壳不共用代码，交给 Cloudflare Worker 的 assets 直接对外，绑 `omni.guohv.com`。
+
+```powershell
+npm install
+npm run dev      # 本地起在 8787
+npm run deploy   # 发布
+```
+
+推到 `main` 由 `.github/workflows/deploy.yml` 自动发布；仓库 Secrets 里放 `CLOUDFLARE_API_TOKEN` 与 `CLOUDFLARE_ACCOUNT_ID`。
 
 ## 协议
 
