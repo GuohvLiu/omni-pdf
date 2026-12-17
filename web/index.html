@@ -67,14 +67,28 @@
         background: var(--accent);
         box-shadow: 0 0 0 4px rgb(201 72 63 / 0.14);
       }
+      .top {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+      }
+      .logo {
+        flex: none;
+        width: 88px;
+        height: 88px;
+        border-radius: 22px;
+      }
+      .titles {
+        min-width: 0;
+      }
       h1 {
-        margin: 22px 0 10px;
+        margin: 8px 0 0;
         font-size: clamp(30px, 5vw, 46px);
         line-height: 1.15;
         letter-spacing: -0.02em;
       }
       .sub {
-        margin: 0 0 28px;
+        margin: 26px 0 28px;
         color: var(--dim);
         font-size: 16px;
         line-height: 1.7;
@@ -130,8 +144,13 @@
   </head>
   <body>
     <main>
-      <div class="mark"><span class="dot"></span>omni.guohv.com · 开发中</div>
-      <h1>Omni PDF</h1>
+      <header class="top">
+        <img class="logo" src="icons/icon.svg" width="88" height="88" alt="Omni PDF" />
+        <div class="titles">
+          <div class="mark"><span class="dot"></span>omni.guohv.com · 开发中</div>
+          <h1>Omni PDF</h1>
+        </div>
+      </header>
       <p class="sub">
         在浏览器界面里处理 PDF，文件留在本机。能读、能批注、能拆能拼；要改字的地方只改那一个字，不动整段版式；要保护的地方加口令、加签名、把该涂黑的地方涂黑。
       </p>
