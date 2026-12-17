@@ -1,0 +1,14 @@
+{
+  "name": "omni-pdf",
+  "compatibility_date": "2026-12-15",
+
+  // 只有一个静态页，没有 Worker 代码，assets 直接对外
+  "workers_dev": false,
+  "assets": {
+    "directory": "./web",
+    "not_found_handling": "single-page-application"
+  },
+
+  // 正式站点以后换成构建产物，域名先占住
+  "routes": [{ "pattern": "omni.guohv.com", "custom_domain": true }]
+}
