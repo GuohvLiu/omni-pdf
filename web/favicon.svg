@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">Omni PDF</title>
+  <g transform="translate(256 256) scale(1) translate(-256 -256)">
+    <path d="M112 0 H400 A112 112 0 0 1 512 112 V400 A112 112 0 0 1 400 512 H112 A112 112 0 0 1 0 400 V112 A112 112 0 0 1 112 0 Z" fill="#c9483f"/>
+    <path d="M156 138 A12 12 0 0 1 168 126 H344 A12 12 0 0 1 356 138 V374 A12 12 0 0 1 344 386 H168 A12 12 0 0 1 156 374 Z" fill="#f7f6f5"/>
+    <path d="M300 126 L351 177 L300 177 Z" fill="#c9483f" stroke="#f7f6f5" stroke-width="10" stroke-linejoin="miter"/>
+  </g>
+</svg>

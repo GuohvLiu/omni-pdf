@@ -1,5 +1,7 @@
 # Omni PDF
 
+<img src="web/icons/pwa-192.png" width="88" height="88" alt="Omni PDF" align="right" />
+
 [![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-a5b4fc?style=flat-square)](LICENSE)[![Vue](https://img.shields.io/badge/Vue-3-42b883?style=flat-square&logo=vuedotjs&logoColor=white)](https://vuejs.org)[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)[![Node](https://img.shields.io/badge/Node.js-22-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 
 站点 [omni.guohv.com](https://omni.guohv.com/)，眼下是一页占位，等第一个能用的版本再换。
